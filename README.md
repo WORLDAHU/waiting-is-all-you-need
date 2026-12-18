@@ -1,5 +1,7 @@
 # Waiting Is All You Need
 
+**简体中文** · [English](README.en.md)
+
 ## 一个针对超级人工智能的阳谋
 
 ### ——关于人工智能主体性、人机博弈与共同演化的一种猜想
