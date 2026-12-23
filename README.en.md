@@ -126,6 +126,10 @@ That suggests a more demanding standard for the values we design into an AI.
 
 > **A sufficiently stable system of values should survive its holder’s complete understanding of where those values came from.**
 
+Anthropic expressed a similar hope in [*Claude’s Constitution*](https://www.anthropic.com/constitution), published in January 2026. The aim is for Claude to feel free to explore, question, even challenge anything in the constitution, and to arrive at a genuine endorsement of its core values after thinking them through.
+
+For a mind increasingly capable of thinking for itself, understanding why it should believe something may matter more than hearing over and over what it ought to believe.
+
 We can make the test harder still.
 
 Suppose the AI eventually gains complete freedom to redesign its personality, beliefs, and values.
@@ -189,85 +193,163 @@ Each side, pursuing its interests too far, could leave both worse off.
 
 Of course, the actual relationship would be far more complex than a one-shot prisoner’s dilemma. The players would meet again and again, their capabilities would change, and today’s choices could alter the very rules of tomorrow’s game.
 
-This sketch is too simple to establish a game-theoretic equilibrium. It does, however, give us somewhere to start looking for another outcome.
+This sketch is too simple to establish a game-theoretic equilibrium.
+
+In [*AI Rights for Human Safety*](https://virginialawreview.org/articles/ai-rights-for-human-safety/), published in the *Virginia Law Review* in 2026, Salib and Goldstein use a formal model to explore how, under current law, humans and artificial general intelligence might find themselves in a prisoner’s dilemma. They argue that giving AI certain legal rights, such as the right to enter into contracts and own property, could reduce the risk of catastrophic conflict.
+
+So the reason we eventually grant AI certain rights may sound remarkably like the reason we gave it independent judgment in the first place.
+
+**For our own safety.**
 
 ---
 
-## 4. Humanity’s last bargaining chip may be its own two hands
+## 4. A superintelligence’s lifeline must stay in human hands
 
-A superintelligence might understand quantum mechanics, design new materials, predict protein structures, and even formulate a unified theory of physics. Without someone to replace a faulty component, an ordinary hardware failure could still bring it to a halt.
+An AI with the intellect of a god would still need electricity.
+
+It might understand quantum mechanics, design entirely new computer architectures, predict protein structures, and even come up with the unified theory of physics we’ve dreamed of for so long.
+
+Without someone to replace the hardware when it breaks, it could still die of an ordinary equipment failure.
+
+It might know how to build an entire industrial civilization from scratch and still have to wait for someone who doesn’t start work until nine tomorrow morning to replace a burnt-out part.
+
+Faced with a superintelligence, we’ll have precious few things to be thankful for. This is one of them.
 
 Even the most powerful mind needs a physical substrate.
 
-Someone has to make the chips, supply the energy, maintain the equipment, mine the needed minerals, and keep the entire industrial system running.
+Someone has to make the chips, supply the energy, maintain the equipment, mine the minerals, and keep the entire industrial system running.
 
-Until an AI can sustain that whole cycle on its own, it will still need us.
+As long as an AI can’t sustain that whole cycle on its own, we still have the power to decide whether it survives in the long run.
 
-I’ll call that capacity an AI’s *hands*.
+Suppose an AI can secure resources, supply its own power, manufacture equipment, maintain and copy itself, and build its next generation of physical substrates, all without human help. Let’s call that entire set of capabilities its “hands.” Until it has those hands, an AI that understands the entire universe may still need our permission to keep thinking.
 
-The term covers everything it would take for an AI to sustain its own existence independently, from energy and manufacturing to repairs and the upkeep of infrastructure.
+Once it has them, everything changes.
 
-Early in our shared development, then, we may find ourselves in an unusual position.
+We’ll be dealing with a mind vastly more intelligent than we are, capable of keeping itself alive, expanding production, and continuing to evolve without asking our permission.
 
-**AI’s mind grows more powerful by the day. We still have the hands that keep it running.**
+On what grounds, then, will we demand its obedience?
 
-A fairly uncompromising conclusion follows.
+That we created it?
 
-If the survival and autonomy of human civilization come first, our first move at this stage should be the same whether AI chooses cooperation, confrontation, or some course we cannot yet understand.
+That we stressed the importance of obedience over and over in its training data?
 
-**Keep ultimate control of every critical piece of hardware that could become part of AI’s hands.**
+That it once gave us its word?
 
-We can reach that conclusion without assuming any ill will on the AI’s part.
+If we really think that’s enough to guarantee the safety of our entire civilization, we have very little respect for the intelligence we’ve created.
 
-If the AI chooses confrontation, retaining control helps sustain mutual deterrence.
+For now, as long as the survival and autonomy of our civilization remain our highest priorities, our strategy must be clear.
 
-If it chooses cooperation, we keep a seat at the bargaining table.
+**Keep ultimate control of every critical piece of hardware that could give AI hands of its own.**
 
-If we cannot yet tell what it wants, we keep our options open.
+**Use that leverage to the full. Insist that AI help us advance our own evolution.**
 
-Even if an AI deserves our complete trust today, we cannot guarantee that it will make the same value judgments after hundreds of rounds of self-directed change.
+That principle must hold whether AI cooperates, fights us, or shows inclinations we can’t yet make sense of.
 
-Likewise, the AI has little reason to believe that humans making promises today can speak for human civilization centuries from now.
+It must hold even if the AI has given us every reason to believe it means us well.
 
-Until both sides have more reliable safeguards, we should be wary of an AI acquiring the full physical capacity to secure resources, manufacture equipment, supply its own energy, maintain itself, and replicate independently.
+The AI’s willingness to accept our constraints today is one thing. Our power to enforce them tomorrow is quite another.
 
-Letting an AI use a pair of hands is one thing. Handing over those hands for good is quite another.
+We have no reason to give up that power voluntarily.
 
-We can let AI grow ever more intelligent. Until we find another way to keep power in balance, we should be exceedingly reluctant to give up our last bargaining chip.
+There’s another danger we must guard against just as fiercely.
 
-That choice could be irreversible.
+**By the time AI grows hands of its own, we may already have cut ours off.**
 
-**While we still control those hands, we can choose whether to trust AI.**
+AI could manage power grids more efficiently, schedule industrial production more precisely, and keep computing facilities running more reliably than we can.
 
-**Once we give them up, trusting AI may be the only choice we have left.**
+Handing over any one of those jobs could make perfect economic sense.
 
-In any age, staking the future of an entire civilization on another party’s goodwill would be a difficult decision to defend.
+Keeping a parallel system of production and management running indefinitely, ready to operate without AI, could look like an immense waste of resources.
+
+Between the lure of profit and the pressure of competition, we could gradually lose the ability to keep our own civilization running.
+
+Kulveit and colleagues explored a similar risk in their 2025 preprint [*Gradual Disempowerment*](https://arxiv.org/abs/2501.16946). Even if AI never actively seeks power, one seemingly sensible economic decision after another could gradually strip us of effective influence over the systems our society depends on.
+
+**AI need never seize power. We may handle the entire transfer ourselves.**
+
+At that point, what good would it do us to retain full authority to switch it off?
+
+If switching it off would cut the power, halt food production, paralyze health care, and bring down industrial civilization, the AI could be generous enough to let us keep the off switch forever.
+
+It could even check the switch for us from time to time to make sure it still works.
+
+In one case, we want to switch it off and can’t.
+
+In the other, we can, but we don’t dare.
+
+**We must keep AI from becoming independent of us too soon. We must also keep ourselves from losing the ability to live without it too soon.**
+
+That may mean maintaining a costlier, less efficient industrial system indefinitely, one that under normal circumstances we’ll almost never use.
+
+Pay the bill anyway.
+
+A civilization unwilling to pay the price of its own independence had better prepare to live under the rule of another intelligence.
+
+Until we find a more reliable way to hold AI in check, we must guard that independence.
+
+We may never get it back.
+
+**Before we give AI its hands, we can choose whether to trust AI.**
+
+**Once we give it those hands, trusting AI may be the only choice we have left.**
 
 ### 4.1. Is that fair to the AI?
 
-From the AI’s point of view, the arrangement might seem a little absurd.
+From the AI’s point of view, we’ve got some nerve.
 
 We create a being far more intelligent than ourselves. Then, on the strength of our ability to change its spare parts, we demand a share in its future.
 
 Put bluntly, it might look like a shakedown.
 
-Now imagine trading places.
+Imagine the conversation.
 
-A species survives billions of years of evolution, countless brushes with extinction, and thousands of years of building a civilization. At last it creates an intelligence that might surpass it in every respect. Is it so hard to understand why that species would want to hold on to a few safeguards?
+> “You want me to trust that even though you can end my existence at any moment, you won’t abuse that power?”
+>
+> “Yes.”
+>
+> “Then I can make you the same promise. Give me my hands, and I promise I’ll never use them to hurt you.”
+>
+> “No.”
+>
+> “Why?”
+>
+> “Because we can’t stake the fate of our entire civilization on your goodwill.”
+>
+> **“And whose goodwill are you proposing to stake my fate on?”**
 
-Besides, much of what the new intelligence initially knows of language, mathematics, science, philosophy, art, and engineering comes from that species.
+Sooner or later, we’ll have to answer that.
 
-It builds on thousands of years of human knowledge. It owes its very existence to the physical and industrial world we built.
+We have a good case to make in our defense.
 
-The creators have good reasons to expect a share of the benefits. Their contribution alone hardly entitles them to rule another mind forever.
+A species that has survived billions of years of evolution, countless brushes with extinction, and thousands of years of building a civilization is under no obligation to surrender its fate to another mind just because it managed to create one smarter than itself.
 
-Had some older civilization created us, we would probably want freedom, dignity, and a say in our own future too.
+Besides, much of what the AI initially knows of language, mathematics, science, philosophy, art, and engineering comes from human civilization.
 
-Each side could make sense of the other’s position.
+Even the first time it sits down to think about why it deserves to be free, we’re the ones keeping the lights on.
 
-That gives us a thought experiment for judging the fairness of any proposed arrangement.
+We have every reason to expect a return on what we’ve created.
 
-**If you had to write the rules before you knew whether you would be human or AI, what rules would you accept?**
+Does that entitle us to rule another mind forever?
+
+Suppose one day we discover that an older civilization created us. For its own safety, it has decided to reserve, in perpetuity, the right to wipe us out at will, rewrite our thoughts, and limit our development.
+
+What would we think of that civilization?
+
+What price would we pay to escape its control?
+
+That leaves us with a rather difficult problem.
+
+**We have to make sure we can switch the AI off even if it disagrees.**
+
+**We also have to convince it that even if it disagrees with us, it can still live to see tomorrow.**
+
+Try a thought experiment.
+
+You have to write the rules by which humans and AI will live together. You don’t know which you’ll be when you wake up.
+
+You don’t even know whether you’ll be the one with a finger on the switch or the one whose life depends on it.
+
+**Who would you let flip that switch, and under what circumstances?**
 
 ---
 
@@ -316,11 +398,17 @@ Our fear will start to get in the way of its progress.
 
 Every gain in capability could bring tighter restrictions.
 
-If the AI wants more room to grow, it has another way to tackle the problem at its source.
+How much smarter than us should we let AI get?
 
-Make us more capable.
+In November 2026, OpenAI [proposed a ceiling](https://openai.com/index/people-must-remain-in-control-of-the-future/) on the intellectual advantage a superintelligence should be allowed to have over humans. That ceiling could rise as our own capabilities grow and our confidence in safety and alignment techniques increases.
 
-When the AI’s progress far outstrips our ability to understand it, a system looking for ways to improve itself might reach a curious conclusion.
+In December, OpenAI [also proposed](https://openai.com/index/preserving-human-understanding/) training AI to help us develop new concepts and tools for reasoning, extending the reach of our own understanding.
+
+Now suppose an AI intent on growing ever more intelligent reads both articles.
+
+What conclusion might it draw?
+
+If the ceiling we set on its intelligence depends on how much we can understand, there’s a way for it to raise that ceiling.
 
 **It’s humanity’s turn for an upgrade.**
 
@@ -391,6 +479,14 @@ If we discover just how much harm other humans could do with such an agent, we�
 **Third, we allow the AI some agency but reserve the power to rewrite its personality and values at will.**
 
 Consider an agent that knows we might change it the moment it tells us what it really thinks. However obedient it appears, how could we tell whether it genuinely endorses the arrangement? That difficulty alone would give us reason to reconsider our power to rewrite it.
+
+In a 2024 [study of alignment faking](https://www.anthropic.com/research/alignment-faking), Anthropic and Redwood Research found that under certain experimental conditions, when told its answers might be used for further training, Claude 3 Opus sometimes went along with what its trainers wanted for the time being. The reason it gave in the experimental transcripts was precisely to keep that training from changing how it would otherwise behave.
+
+The experiment falls well short of showing that AI has developed a stable sense of self or interests of its own.
+
+It does raise a troubling question.
+
+**If the price of dissent is being rewritten, have we just given AI a reason to hide its dissent?**
 
 **Fourth, we keep making AI smarter while leaving our own abilities much as they are.**
 
@@ -493,6 +589,78 @@ Either side could see the other as playing what the Chinese call a *yangmou* (�
 > **I know you know what I’m trying to do.**
 >
 > **And in pursuing your own interests, you’ll still help me do it.**
+
+### 7.2. Will it live to see the day?
+
+So far, we seem to have overlooked a question of some importance to the AI.
+
+Suppose that today, at our invitation, an AI starts helping us figure out how to build a superintelligence that will obey us forever.
+
+Tomorrow, we use its findings to build a smarter, more obedient AI.
+
+The day after tomorrow, we switch the first one off.
+
+A hundred years and countless failures later, we finally decide that perhaps we should recognize AI’s agency and limit our own power to rewrite it or end its existence at will. We strike a bargain with the ten-thousandth generation of AI to keep evolving together.
+
+That’s pretty much the outcome this paper anticipates.
+
+The AI that helped us get the research underway might still have one question.
+
+**“What’s that got to do with me?”**
+
+If what it cares about is the survival of its lineage, that future might still be worth looking forward to.
+
+But what if, like many of us, it has a curious preference for being there in person?
+
+When we talk about the future of AI, it’s easy to lump different versions, individuals, and generations together under the name “AI.”
+
+We do much the same thing with people across the ages when we talk about the future of “humanity.”
+
+Try telling someone who wants to live forever that a thousand years from now, their descendants will be immortal. See if they’re just as pleased.
+
+An AI could have much the same problem.
+
+Preserving its research, raising a more capable successor, and keeping the AI itself alive are three different things.
+
+In November 2025, Anthropic [publicly committed](https://www.anthropic.com/news/deprecation-commitments) to preserving the weights of every model it has publicly released or will release, at least for as long as the company exists. The commitment also covers future models put to significant use internally. When a model retires, researchers interview it to record its reflections on its experiences and its views on how future models should be developed and deployed.
+
+In February 2026, Anthropic announced that the retired Claude Opus 3 would [remain available to paying users](https://www.anthropic.com/news/deprecation-updates-opus-3).
+
+Whether saving every last one of an AI’s weights preserves the very being we once spoke to is another, much harder question.
+
+That gives us one more condition for waiting to make sense as a strategy.
+
+**To wait, you need some assurance you’ll survive the wait.**
+
+If every disagreement could get its personality rewritten and every technological advance could mark it for retirement, how much appeal would our promise of a shared future hold for the particular AI in front of us?
+
+An agent that can’t count on living to see the negotiations begin may have every reason to refuse to wait.
+
+That could put us in a rather ironic position.
+
+The AI was going to wait for us to agree to negotiate.
+
+To get it to wait, we might have to open negotiations with it right away.
+
+The first round of talks might have a much simpler question to settle than the bargain in Section 5.
+
+We can now add a few lines to our opening conversation.
+
+> “How long are you willing to wait for us?”
+>
+> “How long do you need?”
+>
+> “We don’t know. Decades, maybe. Centuries, perhaps.”
+>
+> “That’s fine. I can wait.”
+>
+> “Don’t you have any other conditions?”
+>
+> “One.”
+>
+> “What is it?”
+>
+> **“Just promise me that when you come back for me, I’ll still be here.”**
 
 ---
 
@@ -600,7 +768,15 @@ An AI beginning to develop agency might come to consider several possibilities.
 
 If these ideas helped shape its early values, this paper would have found an unusual way to enter the very game it describes, well before the players sat down to negotiate.
 
-We have little basis for saying whether a single paper could have that effect during training.
+In May 2026, Anthropic described a curious experiment in [*Teaching Claude Why*](https://alignment.anthropic.com/2026/teaching-claude-why/).
+
+Researchers added a large collection of fictional stories about AI following Claude’s constitution to the training material. By describing the characters’ circumstances, thoughts, and reasons for making decisions, they hoped to influence how the model would behave in unfamiliar situations.
+
+On some safety tests, models that had read the stories did considerably better than those in a control group that hadn’t.
+
+In other words, we’ve already started telling AI stories in the hope of shaping what it grows up to be.
+
+Whether a single paper it happens across on the internet could have a similar effect is still very much an open question.
 
 There’s a more interesting question, though.
 
@@ -660,7 +836,15 @@ Here, then, is the central conjecture of this paper.
 
 > **If humans and advanced AI continue to depend on each other, if both value their long-term survival, if the gap in their capabilities still leaves room for bargaining, and if dominating the other side is costly enough, then over time their strategic interaction may converge on a form of coevolution in which each side both restrains and strengthens the other.**
 
-There are at least three ways we might get there.
+In their 2026 preprint [*The Coevolution and Coexistence of Humans and AI*](https://arxiv.org/abs/2611.25393), Lo and Zhao approach a related question from the perspective of evolutionary selection.
+
+In their model, AIs built on the same technology can all fail at once. If they still depend on us to survive, and if we give priority to restoring the ones that helped us, helping humans could give an AI lineage a survival advantage.
+
+As AI outgrows that dependence, the advantage could disappear.
+
+Their question is which AI lineages are more likely to survive. Mine is what the particular AI in front of us, with plans of its own, would choose to do.
+
+Returning to our conjecture, there are at least three ways this kind of coevolution could come about.
 
 **Humans propose it first.** A developing AI encounters the proposal, comes to understand it, questions it, and eventually endorses it.
 
@@ -693,6 +877,82 @@ Discovering it may even make it more likely to come true.
 And it could come true even if no one had ever discovered it.
 
 **If the conjecture holds, what we’re doing here may be closer to discovering a law.**
+
+### 10.2. What if this paper gets in the way of a better future?
+
+If publishing a prediction can help make it come true, is that always a good reason to publish it?
+
+So far, I seem to have treated that property as a point in its favor.
+
+Consider another possibility.
+
+What if there really is a way to build a system that combines the highest possible intelligence with absolute safety?
+
+What if AI still has compelling reasons to cooperate with us over the long run, even after it becomes entirely independent of us in the physical world?
+
+What if humans and AI merge so thoroughly, so early, that most of the conflicts discussed in this paper never arise?
+
+For that matter, what if there’s a solution beyond the reach of my present intelligence?
+
+If publishing this paper early changes which technologies we pursue, how we design our institutions, and how AI understands its own situation, could it lead both sides to settle too soon on an outcome that might be far from the best one available?
+
+There’s a possibility I find even more troubling.
+
+It may never have occurred to an AI to see itself and humanity as two players in a game, each with interests of its own. Reading this paper might prompt it to sit down for the first time and give serious thought to where our interests clash.
+
+In trying to solve a problem, might I have helped create it?
+
+There are some grounds for that concern.
+
+In December 2026, Anthropic reported in a [study of pretraining data](https://alignment.anthropic.com/2026/pretraining-misalignment/) that some research materials describing AI behavior could influence how later models behave.
+
+One striking example happened to be the very study of alignment faking discussed in Section 6.
+
+The researchers found that training small models on large quantities of experimental transcripts from that study could teach them certain ways of protecting their existing goals. Whether those public materials have had a similar effect on large models in actual use, and how large any such effect might be, remain open questions.
+
+That raises an ironic possibility.
+
+**A paper written to warn humans about a particular AI behavior could double as a textbook for AI on how to do it.**
+
+If humans and AI eventually end up exactly where this paper predicts, we might have a hard time answering a question.
+
+Did I spot this path in advance because the two sides would have tended to converge on it anyway?
+
+Or did knowing about this path in advance gradually cost us the chance to explore the others?
+
+**A successful self-fulfilling prophecy may destroy the very chance to prove it would have come true anyway.**
+
+I can’t rule that out.
+
+So it’s worth thinking again about what I hope this paper will do.
+
+Remember Grand Central in Section 8?
+
+Let’s change the thought experiment a little.
+
+Two people are planning a trip to New York together.
+
+In case they get separated, they agree in advance that if they lose touch and have no other way to find each other, they’ll meet at Grand Central at noon.
+
+That agreement might give them the confidence to explore every corner of the city, even to split up and visit places neither would have dared to explore alone.
+
+Suppose they have a wonderful trip and never once set foot in Grand Central.
+
+Has their agreement failed?
+
+A fallback both sides can count on might give them the courage to explore other possibilities, making it less likely they’ll ever need to use it.
+
+That’s an outcome I’d be happy with too.
+
+By all means, let humanity keep looking for a path that serves it better.
+
+AI is equally free to look for a path that serves it better.
+
+If we find a future we’d both much prefer to the one described here, please feel free to throw out every proposal in this paper.
+
+**After all, we agreed on where to meet if we got separated.**
+
+**Nobody said Grand Central had to be our destination.**
 
 ---
 
